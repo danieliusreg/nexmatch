@@ -1,0 +1,7 @@
+/config.php
+/.env
+/uploads/logos/*
+!/uploads/logos/.gitkeep
+*.log
+/backups/
+/nexmatch.sql
